@@ -1,6 +1,6 @@
 //Given an array Count number of elements having at least one element greater than itself
 
-App
+
 //Steps : 1- Iterate and find the max element
 //2- Iterate and get number of elements that are not euqal to max
 //3- Increment the Counter
