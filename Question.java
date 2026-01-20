@@ -14,18 +14,18 @@ public class Question {
     int max = 0;
     int count = 0;
 
-    for (int i = 0; i < arr.length; i++) {
-      if (arr[i] > max) {
-        max = arr[i];
+    for (int i=0; i<arr.length; i++) {
+      if (arr[i]>max) {
+        max=arr[i];
       }
     }
 
-    for (int i = 0; i < arr.length; i++) {
-      if (arr[i] != max) {
+    for (int i=0; i<arr.length; i++) {
+      if (arr[i]!=max) {
         count++;
       }
     }
 
-    System.out.println(count);
+    System.out.println("Count: " + count);
   }
 }
