@@ -1,6 +1,5 @@
 //Given an array Count number of elements having at least one element greater than itself
 
-App
 //Steps : 1- Iterate and find the max element
 //2- Iterate and get number of elements that are not euqal to max
 //3- Increment the Counter
@@ -8,24 +7,24 @@ App
 
 package TechnicalSkills;
 
-public class Question {
+public class CountElementsWithGreaterValue {
   public static void main(String[] args) {
     int arr[] = {2,3,5,6,0,8};
-    int max = 0;
-    int count = 0;
+    int max=0;
+    int count=0;
 
-    for (int i = 0; i < arr.length; i++) {
-      if (arr[i] > max) {
-        max = arr[i];
+    for (int i=0; i<arr.length; i++) {
+      if (arr[i]>max) {
+        max=arr[i];
       }
     }
 
-    for (int i = 0; i < arr.length; i++) {
-      if (arr[i] != max) {
+    for (int i=0; i<arr.length; i++) {
+      if (arr[i]!=max) {
         count++;
       }
     }
 
-    System.out.println(count);
+    System.out.println("Count: "+count);
   }
 }
