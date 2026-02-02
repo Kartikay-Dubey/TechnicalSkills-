@@ -1,5 +1,9 @@
 //Given an array Count number of elements having at least one element greater than itself
 
+<<<<<<< HEAD:CountElementsWithGreaterValue.java
+=======
+
+>>>>>>> ab95a994941022bb189dc90e194e8d5447672303:Question.java
 //Steps : 1- Iterate and find the max element
 //2- Iterate and get number of elements that are not euqal to max
 //3- Increment the Counter
@@ -25,6 +29,10 @@ public class CountElementsWithGreaterValue {
       }
     }
 
+<<<<<<< HEAD:CountElementsWithGreaterValue.java
     System.out.println("Count: "+count);
+=======
+    System.out.println("Count: " + count);
+>>>>>>> ab95a994941022bb189dc90e194e8d5447672303:Question.java
   }
 }

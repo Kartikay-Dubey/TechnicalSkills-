@@ -33,4 +33,4 @@ public class MakeAllElementsEqual {
 // Steps :
 //Find the max element in the array
 //For every element calculate how much it needs to be increase to reach the maximum 
-// Sum all those differences 
+//Sum all those differences 
