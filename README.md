@@ -12,10 +12,6 @@ A compact collection of short Java exercises to improve core DSA logic and probl
 
 ---
 
-\
-
-> Tip: Use an IDE (IntelliJ/VS Code) for easier execution and debugging.
-
 ---
 
 ## 🧭 Technical Skills Subject Codes (short & modern)
@@ -29,22 +25,6 @@ These codes map to learning goals to improve DSA logic and code quality:
 | **TS-DSA-104** | Greedy & Transformations | Convert problems into minimal-operation/greedy forms ✅ |
 | **TS-DSA-105** | Complexity & Optimization | Analyze and improve O(n), O(n log n), O(1) space trade-offs ✅ |
 
----
-
-## 💡 Tips to Improve DSA Logic
-- Always write the simplest correct solution first, then optimize. 🔍
-- Manually trace small inputs; check edge cases (empty, single element, duplicates). ✅
-- State the time and space complexity with each solution. ⏱️
-- Add tests or sample inputs in `main` while practicing. 🧪
-- Refactor repeated patterns into helper methods for clarity. ✨
 
 ---
-
-## Contributing
-- Add new problem files, name them descriptively, and include a short comment on approach and complexity.
-- Keep code Java 8+ compatible and add brief inline comments for reasoning.
-
----
-
-Enjoy practicing — small consistent steps make big improvements! 🚀
 
